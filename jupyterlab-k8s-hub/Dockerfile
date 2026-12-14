@@ -64,7 +64,7 @@ RUN --mount=type=cache,target=${PIP_CACHE_DIR} \
     pycurl \
     jupyterhub==4.1.6 \
     jupyterhub-kubespawner==7.0.0 \
-    jupyterhub-idle-culler==1.2.1
+    jupyterhub-idle-culler==2.1.0
 
 WORKDIR /srv/jupyterhub
 RUN chown ${NB_USER}:${NB_USER} /srv/jupyterhub

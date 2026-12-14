@@ -68,7 +68,7 @@ jupyterhub==4.1.6
     #   -r req_base.in
     #   jupyterhub-kubespawner
     #   jupyterhub-nativeauthenticator
-jupyterhub-idle-culler==1.2.1
+jupyterhub-idle-culler==2.1.0
     # via -r req_base.in
 jupyterhub-kubespawner==7.0.0
     # via -r req_base.in
@@ -96,7 +96,9 @@ oauthlib==4.0.1
 onetimepass==1.0.1
     # via jupyterhub-nativeauthenticator
 packaging==26.4
-    # via jupyterhub
+    # via
+    #   jupyterhub
+    #   jupyterhub-idle-culler
 pamela==1.2.0
     # via jupyterhub
 prometheus-client==0.26.0
@@ -165,6 +167,7 @@ traitlets==5.16.1
     # via
     #   jupyter-telemetry
     #   jupyterhub
+    #   jupyterhub-idle-culler
     #   jupyterhub-kubespawner
 typing-extensions==4.16.0
     # via
